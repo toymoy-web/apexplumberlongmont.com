@@ -1,3 +1,6 @@
-# Intentionally empty. Cloudflare Pages resolves clean/extensionless URLs and
+# Legacy path retired after the service-area geography audit.
+/gunbarrel/ /service-area/ 301
+/gunbarrel /service-area/ 301
+# Otherwise intentionally empty. Cloudflare Pages resolves clean/extensionless URLs and
 # slug/index.html directory routing natively. Do not add rewrite/redirect rules here
 # without a genuine cross-domain or legacy-path need (see Section 12 / Section 4 rule 4).
