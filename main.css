@@ -342,3 +342,8 @@ body.blog-page{background:#fff;}
 .utility-bar .utility-phone{color:#fff;font-weight:700;}
 .block h3{font-size:1.12rem;color:var(--color-cobalt-dark);margin:1.1em 0 .35em;}
 .block h3:first-of-type{margin-top:.6em;}
+
+.social-row{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+.social-row a{display:inline-block;padding:6px 12px;border:1px solid #4C555D;border-radius:999px;color:#E4E8EB;font-size:0.8rem;font-weight:600;text-decoration:none;transition:background .15s,color .15s,border-color .15s;}
+.social-row a:hover,.social-row a:focus-visible{background:#C4E15B;border-color:#C4E15B;color:#242A31;}
+.site-footer .footer-blurb{color:#C9CFD4;}
