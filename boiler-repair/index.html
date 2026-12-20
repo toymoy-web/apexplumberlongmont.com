@@ -182,6 +182,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
 <style id="batch9-menu-and-card-audit">@media(max-width:900px){button.menu-toggle{min-width:44px;min-height:44px}}</style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body class="">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -252,12 +266,12 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 
 
 <div class="content-main">
-<section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">
+<section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title" data-dispatch-edge="end">
 <h2 id="leadsmart-intake-brand-title">Boiler name and symptom</h2>
 <p>Navien and Weil-McLain are examples of boiler brands. Report the name if you know it, where you see water and whether the problem affects one zone or the whole building. A label does not change the scope of the boiler service.</p>
 </section>
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is the boiler not heating as usual?</strong><p class="body-dispatch-text">Tell us if one zone or the whole building is affected and whether you see a leak.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
-<section class="block" id="intro">
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is the boiler not heating as usual?</strong><p class="body-dispatch-text">Tell us if one zone or the whole building is affected and whether you see a leak.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
+<section class="block" id="intro" data-dispatch-edge="start" data-dispatch-receive>
 <p>Boiler repair covers gas and electric hydronic heating systems that circulate hot water or steam through radiators or baseboard units instead of blowing warm air through ducts. Longmont's older housing stock includes a real number of homes built with this kind of heat, and a boiler failure in January isn't something to leave for a scheduled appointment.</p><p>Most boiler calls fall into a small set of real causes: no heat at all, one or two radiators staying cold while others work, a pressure gauge reading too low or too high, or an active leak somewhere in the system.</p></section>
 <section class="block" id="signs">
 <div class="section-head"><span class="spec-tag">Signs to watch for</span><h2>Signs Your Boiler Needs Repair</h2></div><span aria-hidden="true" class="visually-hidden">. </span>

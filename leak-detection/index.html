@@ -182,6 +182,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
 <style id="batch9-menu-and-card-audit">@media(max-width:900px){button.menu-toggle{min-width:44px;min-height:44px}}</style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body class="">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -252,12 +266,12 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 
 
 <div class="content-main">
-<section class="leadsmart-intake" id="leadsmart-intake-l1" aria-labelledby="leadsmart-intake-l1-title">
+<section class="leadsmart-intake" id="leadsmart-intake-l1" aria-labelledby="leadsmart-intake-l1-title" data-dispatch-edge="end">
 <h2 id="leadsmart-intake-l1-title">Hidden leaks, pipe joints and leaking shutoff valves</h2>
 <p>Call about leak detection in a kitchen or bathroom, a hidden line in a wall or ceiling, or a leak below ground. If it is a basement or outdoor pipe that needs repair, say where water appears. A high bill or meter movement with taps off can help locate a hidden leak. A leaking shutoff valve or pipe joint can also look like a larger line problem. Listening, electronic and thermal checks are possible methods, depending on the location.</p>
 </section>
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need help finding a leak?</strong><p class="body-dispatch-text">Share where you first noticed water and whether it is still spreading.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
-<section class="block" id="intro">
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need help finding a leak?</strong><p class="body-dispatch-text">Share where you first noticed water and whether it is still spreading.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
+<section class="block" id="intro" data-dispatch-edge="start" data-dispatch-receive>
 <p>Leak detection covers finding a hidden water leak, whether that's inside a wall, under a slab, in a crawlspace, or along a buried service line, before deciding on a repair. A meaningful share of the calls this trade gets in Longmont are exactly this: water is going somewhere it shouldn't, and the homeowner has no way to see where.</p><p>Locating the leak accurately before opening anything up is what keeps a repair contained to the actual problem area instead of turning into exploratory demolition.</p></section>
 <section class="block" id="meter-and-bill">
 <div class="section-head"><span class="spec-tag">Water bill or meter</span><h2>Meter Running With Everything Off? How to Confirm a Leak</h2></div><span aria-hidden="true" class="visually-hidden">. </span>

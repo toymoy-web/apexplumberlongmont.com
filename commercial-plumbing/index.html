@@ -182,6 +182,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
 <style id="batch9-menu-and-card-audit">@media(max-width:900px){button.menu-toggle{min-width:44px;min-height:44px}}</style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body class="">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -254,12 +268,12 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 
 
 <div class="content-main">
-<section class="leadsmart-intake" id="leadsmart-intake-c0" aria-labelledby="leadsmart-intake-c0-title">
+<section class="leadsmart-intake" id="leadsmart-intake-c0" aria-labelledby="leadsmart-intake-c0-title" data-dispatch-edge="end">
 <h2 id="leadsmart-intake-c0-title">Commercial plumbing by building and job</h2>
 <p>Call about a restaurant, hotel, office building, retail store, warehouse or multifamily property. Tell us if the work is commercial drain cleaning, a toilet or floor drain repair, a water heater repair or a sewer line repair. Give the affected floor or unit and any access or business-hour limits.</p>
 </section>
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Plumbing problem at a business?</strong><p class="body-dispatch-text">Share the type of space, what has stopped working and when someone can give access.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
-<section class="leadsmart-intake" id="leadsmart-intake-c1" aria-labelledby="leadsmart-intake-c1-title">
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Plumbing problem at a business?</strong><p class="body-dispatch-text">Share the type of space, what has stopped working and when someone can give access.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-c1" aria-labelledby="leadsmart-intake-c1-title" data-dispatch-edge="start" data-dispatch-join="start">
 <h2 id="leadsmart-intake-c1-title">Grease trap cleaning and installation</h2>
 <p>Call about scheduled commercial grease-trap cleaning, repeated grease backup or installing an interceptor. Say whether the trap is indoors or outside and whether the kitchen already has an active backup. Clearing a kitchen drain, cleaning an interceptor and fitting a new one are separate jobs.</p>
 <p>Schier and Zurn are examples of commercial grease-interceptor brands. If the label is visible, give the brand and tell us whether the unit is indoors or outside and whether a drain is backing up now.</p>

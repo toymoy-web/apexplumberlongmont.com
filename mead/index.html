@@ -173,6 +173,20 @@
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
 <style id="batch9-menu-and-card-audit">@media(max-width:900px){button.menu-toggle{min-width:44px;min-height:44px}}</style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body class="">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -240,10 +254,12 @@
 </section>
 <div class="wrap layout">
 <div class="content-main">
-<section class="block" id="intro">
-<p>Mead is a Statutory Town in Weld County, platted in 1906 and incorporated in 1908. That founding-era core still stands today, which is exactly why Mead genuinely needs the same aging-pipe evaluation as Longmont's own historic neighborhoods rather than the newer-construction assumptions that fit most of its Carbon Valley neighbors.</p><p>Mead sits about 8 to 9 miles from Longmont, close enough that our standard response time applies here the same as anywhere else in the service area. Real growth in recent decades has added new subdivisions around that older core rather than replacing it, which is the housing mix that genuinely sets Mead apart from Frederick or Firestone, both of which grew almost entirely after 2000.</p></section>
-<section class="block" id="before-we-arrive">
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
+<section class="block" id="intro" data-dispatch-accept>
+<p>Mead is a Statutory Town in Weld County, platted in 1906 and incorporated in 1908. That founding-era core still stands today, which is exactly why Mead genuinely needs the same aging-pipe evaluation as Longmont's own historic neighborhoods rather than the newer-construction assumptions that fit most of its Carbon Valley neighbors.</p><p>Mead sits about 8 to 9 miles from Longmont, close enough that our standard response time applies here the same as anywhere else in the service area. Real growth in recent decades has added new subdivisions around that older core rather than replacing it, which is the housing mix that genuinely sets Mead apart from Frederick or Firestone, both of which grew almost entirely after 2000.</p>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-dispatch-tighten data-dispatch-attach><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
+</section>
+<section class="block" id="before-we-arrive" data-dispatch-edge="start" data-dispatch-receive>
+
 <div class="section-head"><span class="spec-tag">If it's active right now</span>
 
 <h2>Before We Arrive</h2></div><span aria-hidden="true" class="visually-hidden">. </span>

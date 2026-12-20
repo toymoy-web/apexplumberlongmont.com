@@ -176,6 +176,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
 <style id="batch9-menu-and-card-audit">@media(max-width:900px){button.menu-toggle{min-width:44px;min-height:44px}}</style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body class="">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -242,10 +256,12 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </section>
 <div class="wrap layout">
 <div class="content-main">
-<section class="block" id="intro">
-<p>A slab leak is a leak in a water line running underneath a home's concrete foundation, which needs a different diagnostic approach and a different set of repair options than a leak in a wall or an overhead line. This page covers that specific situation, distinct from general leak detection elsewhere in the house.</p><p>The under-slab location is what makes this different: accessing the pipe means either tunneling beneath the slab, breaking through the concrete, or rerouting the line entirely through an accessible path instead, and choosing correctly starts with confirming the exact spot.</p></section>
-<section class="block" id="slab-signs">
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Suspect a leak under the floor?</strong><p class="body-dispatch-text">Describe the damp spot, warm patch or sound you noticed and when it started.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
+<section class="block" id="intro" data-dispatch-accept>
+<p>A slab leak is a leak in a water line running underneath a home's concrete foundation, which needs a different diagnostic approach and a different set of repair options than a leak in a wall or an overhead line. This page covers that specific situation, distinct from general leak detection elsewhere in the house.</p><p>The under-slab location is what makes this different: accessing the pipe means either tunneling beneath the slab, breaking through the concrete, or rerouting the line entirely through an accessible path instead, and choosing correctly starts with confirming the exact spot.</p>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten data-dispatch-attach><div class="body-dispatch-copy"><strong class="body-dispatch-label">Suspect a leak under the floor?</strong><p class="body-dispatch-text">Describe the damp spot, warm patch or sound you noticed and when it started.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
+</section>
+<section class="block" id="slab-signs" data-dispatch-edge="start" data-dispatch-receive>
+
 <div class="section-head"><span class="spec-tag">Signs</span>
 
 <h2>Warm Floors, Running Sounds and Water Rising Through Concrete</h2></div><span aria-hidden="true" class="visually-hidden">. </span>

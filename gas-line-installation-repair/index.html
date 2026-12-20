@@ -182,6 +182,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
 <style id="batch9-menu-and-card-audit">@media(max-width:900px){button.menu-toggle{min-width:44px;min-height:44px}}</style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body class="">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -252,12 +266,12 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 
 
 <div class="content-main">
-<section class="leadsmart-intake" id="leadsmart-intake-a0" aria-labelledby="leadsmart-intake-a0-title">
+<section class="leadsmart-intake" id="leadsmart-intake-a0" aria-labelledby="leadsmart-intake-a0-title" data-dispatch-edge="end">
 <h2 id="leadsmart-intake-a0-title">Gas line installation, repair and appliance connections</h2>
 <p>For planned gas plumbing, call about gas line installation, repair, replacement or professional leak detection. Say if the new connection is for a stove, dryer, outdoor grill, fireplace, pool heater or generator. If you smell gas or suspect an active leak, leave immediately and call your gas utility or emergency services from a safe location. Do not call to schedule plumbing work from inside.</p>
 </section>
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Planning gas-line work?</strong><p class="body-dispatch-text">Tell us whether this is a new connection, relocation or other planned work.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
-<section class="block" id="intro">
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Planning gas-line work?</strong><p class="body-dispatch-text">Tell us whether this is a new connection, relocation or other planned work.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
+<section class="block" id="intro" data-dispatch-edge="start" data-dispatch-receive>
 <p>Gas line installation and repair covers running a new gas line for an appliance, generator, or outdoor fire feature, and repairing or replacing an existing line that's damaged, leaking, or undersized for its current load. Because a mistake here carries real safety consequences, this work follows a strict process, not shortcuts.</p><p>New installation demand has grown with outdoor kitchens, fire pits, and backup generators becoming more common additions to Longmont homes, each of which needs a correctly sized line run and connected to code.</p></section>
 <section class="block" id="gas-safety">
 <div class="section-head"><span class="spec-tag">Safety</span><h2>If You Smell Gas, Leave First and Call Second</h2></div><span aria-hidden="true" class="visually-hidden">. </span>

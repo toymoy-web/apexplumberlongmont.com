@@ -182,6 +182,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
 <style id="batch9-menu-and-card-audit">@media(max-width:900px){button.menu-toggle{min-width:44px;min-height:44px}}</style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body class="">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -252,13 +266,13 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 
 
 <div class="content-main">
-<section class="leadsmart-intake" id="leadsmart-intake-f2" aria-labelledby="leadsmart-intake-f2-title">
+<section class="leadsmart-intake" id="leadsmart-intake-f2" aria-labelledby="leadsmart-intake-f2-title" data-dispatch-edge="end">
 <h2 id="leadsmart-intake-f2-title">Shower valves, tub connections and leaking drains</h2>
 <p>For a shower, say if the valve or cartridge needs replacement, the diverter sticks, pressure is low or the temperature shifts. Mention a leak behind the wall or at a shower drain. For a bathtub, tell us if the faucet, drain or overflow leaks, or if this is new plumbing for a freestanding or walk-in tub. A new showerhead, rainfall fixture or thermostatic valve can change what connections need checking.</p>
 <p>Delta and Moen are examples of names on shower trim. Tell us if this is a temperature, diverter or leak issue. The brand on the outside does not establish which valve or replacement part is behind it.</p>
 </section>
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
-<section class="block" id="intro">
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
+<section class="block" id="intro" data-dispatch-edge="start" data-dispatch-receive>
 <p>Shower and bathtub installation covers replacing an existing unit, whether that's a direct swap or a full conversion, most commonly from an old tub-shower combo to a walk-in shower. The plumbing work behind the surface, the valve, drain, and supply connections, matters as much as the fixture itself.</p><p>A walk-in shower conversion has become a genuinely common request in Longmont's older homes, both for updating a dated bathroom and for aging-in-place accessibility.</p></section>
 <section class="block" id="install-scope">
 <div class="section-head"><span class="spec-tag">Installation</span><h2>What Plumbing Work a New Shower or Tub Involves</h2></div><span aria-hidden="true" class="visually-hidden">. </span>
