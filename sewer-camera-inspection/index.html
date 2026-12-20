@@ -18,7 +18,7 @@
 <link href="/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/favicon-512.png" rel="icon" sizes="512x512" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
@@ -163,6 +163,19 @@
  }
 }
 </script>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch9-menu-and-card-audit">@media(max-width:900px){button.menu-toggle{min-width:44px;min-height:44px}}</style>
 </head>
 <body class="">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -209,7 +222,8 @@
 <div class="wrap">
 <div>
 <span class="spec-tag">Sewer camera inspection · Longmont, CO</span>
-<h1>Sewer Camera Inspection in Longmont, CO</h1><span aria-hidden="true" class="visually-hidden">. </span>
+<h1>Sewer Camera Inspection in Longmont, CO</h1>
+<p class="service-hero-intake">When you call, tell us why you need the sewer checked and whether any drains are backing up.</p><span aria-hidden="true" class="visually-hidden">. </span>
 <p class="lede">A camera inspection shows the actual condition of a sewer line instead of guessing from symptoms, whether that's before a home purchase or after a repeat clog.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+13035523896">Call (303) 552-3896</a>
@@ -231,7 +245,10 @@
 <section class="block" id="intro">
 <p>A sewer camera inspection runs a waterproof camera on a flexible cable through the main sewer line to document its real condition, on its own, separate from any repair work. That makes it useful in situations well beyond an active backup.</p><p>The most common reasons for a standalone inspection are a home purchase due diligence check, recurring clogs with no obvious cause, or simply wanting to know a line's condition before it becomes an emergency.</p></section>
 <section class="block" id="camera-locate">
-<div class="section-head"><span class="spec-tag">How it works</span><h2>What the Camera Shows and How We Locate the Problem</h2></div><span aria-hidden="true" class="visually-hidden">. </span>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need to see what is inside the line?</strong><p class="body-dispatch-text">Say whether this is a repeat backup or a check before buying or repairing the property.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
+<div class="section-head"><span class="spec-tag">How it works</span>
+
+<h2>What the Camera Shows and How We Locate the Problem</h2></div><span aria-hidden="true" class="visually-hidden">. </span>
 <p>A camera on a flexible line travels through the pipe and records what it sees. Roots, cracks, bellies, broken joints and buildup show up on screen. A locator on the surface can mark where the camera is, so the spot above can be marked.</p><p>That marking is the difference between a vague diagnosis and a targeted repair. It also helps after another plumber could not find the problem.</p></section>
 <section class="block" id="symptom-bridge">
 <div class="section-head"><span class="spec-tag">Not sure what this is called?</span><h2>Buying an Older Longmont Home, or Tired of Guessing What's Wrong?</h2></div><span aria-hidden="true" class="visually-hidden">. </span>
@@ -322,7 +339,7 @@
 </div>
 </div>
 </section>
-<section class="final-cta section">
+<section class="final-cta section" data-service-close="true">
 <div class="wrap">
 <div><h2>Need a plumber in Longmont right now?</h2><p class="final-cta-sub">Call (303) 552-3896 for 24/7 emergency dispatch in Longmont, CO.</p></div>
 <a class="btn" href="tel:+13035523896">Call (303) 552-3896</a>

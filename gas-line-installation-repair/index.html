@@ -18,7 +18,7 @@
 <link href="/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/favicon-512.png" rel="icon" sizes="512x512" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
@@ -163,6 +163,25 @@
  }
 }
 </script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch9-menu-and-card-audit">@media(max-width:900px){button.menu-toggle{min-width:44px;min-height:44px}}</style>
 </head>
 <body class="">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -209,7 +228,8 @@
 <div class="wrap">
 <div>
 <span class="spec-tag">Gas line installation and repair · Longmont, CO</span>
-<h1>Emergency Gas Line Repair &amp; Installation in Longmont, CO</h1><span aria-hidden="true" class="visually-hidden">. </span>
+<h1>Emergency Gas Line Repair &amp; Installation in Longmont, CO</h1>
+<p class="service-hero-intake">For planned gas-line work, tell us what appliance is involved and whether there is already a line at that location.</p><span aria-hidden="true" class="visually-hidden">. </span>
 <p class="lede">Gas line work is safety-critical, not a place to guess. We install new lines for appliances and repair existing ones to code, with a real leak-detection process.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+13035523896">Call (303) 552-3896</a>
@@ -227,7 +247,16 @@
 </div>
 </section>
 <div class="wrap layout">
+
+
+
+
 <div class="content-main">
+<section class="leadsmart-intake" id="leadsmart-intake-a0" aria-labelledby="leadsmart-intake-a0-title">
+<h2 id="leadsmart-intake-a0-title">Gas line installation, repair and appliance connections</h2>
+<p>For planned gas plumbing, call about gas line installation, repair, replacement or professional leak detection. Say if the new connection is for a stove, dryer, outdoor grill, fireplace, pool heater or generator. If you smell gas or suspect an active leak, leave immediately and call your gas utility or emergency services from a safe location. Do not call to schedule plumbing work from inside.</p>
+</section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Planning gas-line work?</strong><p class="body-dispatch-text">Tell us whether this is a new connection, relocation or other planned work.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
 <section class="block" id="intro">
 <p>Gas line installation and repair covers running a new gas line for an appliance, generator, or outdoor fire feature, and repairing or replacing an existing line that's damaged, leaking, or undersized for its current load. Because a mistake here carries real safety consequences, this work follows a strict process, not shortcuts.</p><p>New installation demand has grown with outdoor kitchens, fire pits, and backup generators becoming more common additions to Longmont homes, each of which needs a correctly sized line run and connected to code.</p></section>
 <section class="block" id="gas-safety">
@@ -314,7 +343,7 @@
 </div>
 </div>
 </section>
-<section class="final-cta section">
+<section class="final-cta section" data-service-close="true">
 <div class="wrap">
 <div><h2>Need a plumber in Longmont right now?</h2><p class="final-cta-sub">Call (303) 552-3896 for 24/7 emergency dispatch in Longmont, CO.</p></div>
 <a class="btn" href="tel:+13035523896">Call (303) 552-3896</a>

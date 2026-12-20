@@ -18,7 +18,7 @@
 <link href="/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/favicon-512.png" rel="icon" sizes="512x512" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
@@ -163,6 +163,19 @@
  }
 }
 </script>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch9-menu-and-card-audit">@media(max-width:900px){button.menu-toggle{min-width:44px;min-height:44px}}</style>
 </head>
 <body class="">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -209,7 +222,8 @@
 <div class="wrap">
 <div>
 <span class="spec-tag">Septic tank pumping · Longmont, CO</span>
-<h1>Septic Tank Pumping in Longmont, CO</h1><span aria-hidden="true" class="visually-hidden">. </span>
+<h1>Septic Tank Pumping in Longmont, CO</h1>
+<p class="service-hero-intake">When you call, tell us the last pump-out date if you know it and whether you’ve noticed slow drains, odors or standing water.</p><span aria-hidden="true" class="visually-hidden">. </span>
 <p class="lede">Properties outside Longmont's municipal sewer system rely on a septic tank that needs periodic pumping, not just service when something already smells wrong.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+13035523896">Call (303) 552-3896</a>
@@ -231,7 +245,10 @@
 <section class="block" id="intro">
 <p>Septic tank pumping covers removing accumulated solids from a septic tank before they overflow into the drain field, along with inspecting the tank's baffles and overall condition while it's open. Properties on the unincorporated edges of the Longmont area, outside municipal sewer service, rely on a septic system that needs this on a real schedule, not just reactively.</p><p>Regular pumping is genuinely cheaper than the alternative. A tank that overflows into the drain field can cause damage that costs far more to fix than pumping ever would.</p></section>
 <section class="block" id="septic-signs">
-<div class="section-head"><span class="spec-tag">Signs</span><h2>Slow Drains, Odors and Soggy Ground Near the Tank</h2></div><span aria-hidden="true" class="visually-hidden">. </span>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
+<div class="section-head"><span class="spec-tag">Signs</span>
+
+<h2>Slow Drains, Odors and Soggy Ground Near the Tank</h2></div><span aria-hidden="true" class="visually-hidden">. </span>
 <p>Slow drains in every fixture, gurgling and a wet or smelly area over the drain field can mean the tank is full. Call before it backs up into the house. If you are unsure whether your property is on septic, <a href="/sewer-camera-inspection/">sewer camera inspection</a> can help trace the line.</p></section>
 <section class="block" id="signs">
 <div class="section-head"><span class="spec-tag">Signs to watch for</span><h2>Signs Your Septic Tank Needs Pumping</h2></div><span aria-hidden="true" class="visually-hidden">. </span>
@@ -315,7 +332,7 @@
 </div>
 </div>
 </section>
-<section class="final-cta section">
+<section class="final-cta section" data-service-close="true">
 <div class="wrap">
 <div><h2>Need a plumber in Longmont right now?</h2><p class="final-cta-sub">Call (303) 552-3896 for 24/7 emergency dispatch in Longmont, CO.</p></div>
 <a class="btn" href="tel:+13035523896">Call (303) 552-3896</a>

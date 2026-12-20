@@ -18,7 +18,7 @@
 <link href="/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/favicon-512.png" rel="icon" sizes="512x512" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
@@ -163,6 +163,25 @@
  }
 }
 </script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch9-menu-and-card-audit">@media(max-width:900px){button.menu-toggle{min-width:44px;min-height:44px}}</style>
 </head>
 <body class="">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -209,7 +228,8 @@
 <div class="wrap">
 <div>
 <span class="spec-tag">Water filtration installation · Longmont, CO</span>
-<h1>Water Filtration Installation in Longmont, CO</h1><span aria-hidden="true" class="visually-hidden">. </span>
+<h1>Water Filtration Installation in Longmont, CO</h1>
+<p class="service-hero-intake">When you call, tell us what you’ve noticed in the water and whether a treatment system is already installed.</p><span aria-hidden="true" class="visually-hidden">. </span>
 <p class="lede">Filtration and softening solve different problems. If it's taste, odor, or what's actually in the water rather than hardness, filtration is the right system.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+13035523896">Call (303) 552-3896</a>
@@ -227,7 +247,16 @@
 </div>
 </section>
 <div class="wrap layout">
+
+
+
+
 <div class="content-main">
+<section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">
+<h2 id="leadsmart-intake-brand-title">Drinking-water filter label</h2>
+<p>iSpring and Waterdrop are examples of under-sink filter brands. For a whole-house system, describe the equipment at the main supply instead. The system type matters more than the label.</p>
+</section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
 <section class="block" id="intro">
 <p>Water filtration installation covers systems that remove chlorine taste and odor, sediment, and other contaminants from drinking and household water, which is a different job than a water softener, which targets hardness minerals specifically. Some Longmont households benefit from both installed together, but they solve genuinely different problems.</p><p>Whole-home filtration treats water as it enters the house, while under-sink reverse osmosis targets just the drinking water tap. Which one makes sense depends on what's actually being solved.</p></section>
 <section class="block" id="filter-types">
@@ -317,7 +346,7 @@
 </div>
 </div>
 </section>
-<section class="final-cta section">
+<section class="final-cta section" data-service-close="true">
 <div class="wrap">
 <div><h2>Need a plumber in Longmont right now?</h2><p class="final-cta-sub">Call (303) 552-3896 for 24/7 emergency dispatch in Longmont, CO.</p></div>
 <a class="btn" href="tel:+13035523896">Call (303) 552-3896</a>

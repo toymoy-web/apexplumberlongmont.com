@@ -18,7 +18,7 @@
 <link href="/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/favicon-512.png" rel="icon" sizes="512x512" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
@@ -163,6 +163,25 @@
  }
 }
 </script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch9-menu-and-card-audit">@media(max-width:900px){button.menu-toggle{min-width:44px;min-height:44px}}</style>
 </head>
 <body class="">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -209,7 +228,8 @@
 <div class="wrap">
 <div>
 <span class="spec-tag">Drain cleaning and unclogging · Longmont, CO</span>
-<h1>Emergency Drain Cleaning &amp; Unclogging in Longmont, CO</h1><span aria-hidden="true" class="visually-hidden">. </span>
+<h1>Emergency Drain Cleaning &amp; Unclogging in Longmont, CO</h1>
+<p class="service-hero-intake">When you call, tell us which fixture is blocked and whether other drains are slow or backing up too.</p><span aria-hidden="true" class="visually-hidden">. </span>
 <p class="lede">A slow drain rarely fixes itself, and store-bought drain cleaner often just masks the problem for a week. We clear the actual blockage with equipment built for it.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+13035523896">Call (303) 552-3896</a>
@@ -227,7 +247,22 @@
 </div>
 </section>
 <div class="wrap layout">
+
+
+
+
+
+
 <div class="content-main">
+<section class="leadsmart-intake" id="leadsmart-intake-d0" aria-labelledby="leadsmart-intake-d0-title">
+<h2 id="leadsmart-intake-d0-title">Drain clearing in the kitchen, bath, basement and outside</h2>
+<p>For drain cleaning, say whether a kitchen or bathroom sink is slow, hair clogs the shower or bathtub, or water backs up into a laundry or basement floor drain. Mention gurgling, odor and whether another fixture triggers it. For a garage floor, patio, yard or outdoor drain, describe where the line ends if you know; plumbing drains and stormwater systems are different jobs.</p>
+</section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">More than one drain slowing down?</strong><p class="body-dispatch-text">Tell us which fixtures are affected and whether water is backing up now.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-d1" aria-labelledby="leadsmart-intake-d1-title">
+<h2 id="leadsmart-intake-d1-title">Main drain cleaning versus a branch clog</h2>
+<p>For main drain cleaning, tell us how many fixtures back up, where wastewater appears first and whether one water use triggers the others. A common line may need clearing, but a line that backs up again after service may need a separate inspection.</p>
+</section>
 <section class="block" id="intro">
 <p>Drain cleaning and unclogging covers clearing blockages in kitchen sinks, bathroom sinks, tubs and showers, and laundry drains, using mechanical snaking rather than chemical drain cleaner, which can damage older pipe and doesn't reliably clear the kind of blockage that keeps recurring.</p><p>Most household drain clogs come from a small set of real causes: grease and food buildup in kitchen lines, hair and soap residue in bathroom lines, and lint or debris in laundry lines. Identifying which one you're dealing with changes the right approach.</p></section>
 <section class="block" id="which-drain">
@@ -325,7 +360,7 @@
 </div>
 </div>
 </section>
-<section class="final-cta section">
+<section class="final-cta section" data-service-close="true">
 <div class="wrap">
 <div><h2>Need a plumber in Longmont right now?</h2><p class="final-cta-sub">Call (303) 552-3896 for 24/7 emergency dispatch in Longmont, CO.</p></div>
 <a class="btn" href="tel:+13035523896">Call (303) 552-3896</a>
